@@ -2,4 +2,4 @@
 
 # Inpatient Capacity Modeling
 
-This project simulates strategic planning initiatives and measures inpatient demand, capacity and utilization of the simulation.
+This project simulates strategic planning initiatives and measures inpatient demand, capacity and utilization of the simulation against historic performance.
