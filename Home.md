@@ -5,5 +5,5 @@
 This project simulates strategic planning initiatives and measures inpatient demand, capacity and utilization of the simulation against historic performance.
 
 ### Authors:
-* Greg Lenane
-* Laith Alazzam
+* Greg Lenane (gregory.lenane@mssm.edu)
+* Laith Alazzam (laith.alazzam@mssm.edu)
