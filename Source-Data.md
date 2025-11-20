@@ -10,3 +10,5 @@ Inpatient charge detail table. This table provides billing detail for encounters
 [Tableau Dashboard](https://tableau.mountsinai.org/#/workbooks/13975/views) authored by Juliet Montague. This project leverages the census summary dashboard which provides unit capacity by day and allows us to align with nursing's internal definitions of unit type.
 ### DASHBD_USER.CLARITY_DEP_REF
 This is an underlying mapping table within the nursing finance dashboard that allows us associate IP units with their service grouping (unit type) as defined by nursing to ensure alignment with how IP units are defined.
+
+# MSX_IP_PROC
