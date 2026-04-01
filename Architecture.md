@@ -344,10 +344,10 @@ Oracle DB (IPCAP_BEDCHARGES) ─────────────────
 Oracle DB (IPCAP_PROCEDURE_DATA) ───── emergency_exclusion()                   │
                                                ↑                               │
 model-execution-projections.R                  │           model-execution-    │
-model-execution-location-swap.R  ←─────────────┘           location-swap.R    │
+model-execution-location-swap.R  ←─────────────┘           location-swap.R     │
          │                                                       │             │
-         └───────────────────────┬─────────────────────────────┘             │
-                                 │  ← loaded from `baseline` ←───────────────┘
+         └───────────────────────┬─────────────────────────────┘               │
+                                 │  ← loaded from `baseline` ←─────────────────┘
                                  v
                       ip_utilization_model()
                         │
